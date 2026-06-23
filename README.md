@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Zülal
 
-<!--
-**ZulalMeydan35/ZulalMeydan35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Programming Student  
+💻 Focused on Java, C#, and backend logic  
+🚀 I enjoy building small projects to improve my programming skills
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🧠 Skills
+
+- Java (Console Applications, OOP Basics)
+- C# (Console Apps, Logic Design)
+- Problem Solving
+- Basic Algorithms
+- Git & GitHub
+
+---
+
+# 📌 Projects
+
+### 🏦 Bank System (Java)
+Simple ATM-like system with deposit, withdraw and balance operations.
+
+### 🔐 Login System (C#)
+User authentication system with login attempts and menu control.
+
+### 🧮 Calculator Apps
+Multiple console calculators with arithmetic operations.
+
+### 🎲 Random Story Generator
+Generates random stories using arrays and random class.
+
+---
+
+# 📈 Goals
+
+- Learn Object Oriented Programming deeply
+- Build GUI applications (Java Swing / C# WinForms)
+- Improve backend development skills
+- Work on real-world projects
+
+---
+
+# 📫 Contact
+
+- GitHub: https://github.com/ZulalMeydan35
